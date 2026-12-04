@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIF3xAxIEnZLIFf8XlhQqXmVguPqAhwnh197Zwb2ngJ5mAiEAl2SdnQ2aiXjZrpSiBHV2xd6RfaRAisZl1pXdYShfxQI=
+WATHEMER-STORE 1 a48cf502 MEUCIQCY2Cb/87xduOppq7aTubVJFovrLeCa3M9RLAIbW+QsoAIgIsbTZhR3dlPRV/mNA5aahrmWJpGGWv74fC5ket6qbRQ=
 {
  "schema": 1,
  "store": "wathemer/themes-staging",
- "serial": 9,
- "generated": "2026-12-04T04:48:08Z",
+ "serial": 10,
+ "generated": "2026-12-04T04:49:28Z",
  "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
@@ -124,6 +124,35 @@ WATHEMER-STORE 1 a48cf502 MEUCIF3xAxIEnZLIFf8XlhQqXmVguPqAhwnh197Zwb2ngJ5mAiEAl2
      "path": "themes/r34-yellow/1/wallpaper.webp",
      "sha256": "4a0d29b6d75a6bfa09d237512e9a7c67083a46663381b0008dd49e2b0cc7e323"
     }
+   }
+  }
+ ],
+ "wallpapers": [
+  {
+   "id": "selftest-wp-1796359562",
+   "version": 1,
+   "name": "Self-test wallpaper",
+   "author": "Self-test",
+   "category": "selftest",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "minApp": 245,
+   "type": "static",
+   "dim": 0,
+   "width": 720,
+   "height": 1600,
+   "file": {
+    "url": "https://github.com/wathemer/themes-staging/releases/download/wp-selftest-wp-1796359562-v1/wp-selftest-wp-1796359562-v1.webp",
+    "size": 3204,
+    "sha256": "7b1bbc59c93283b232d7204f9abfeffbe484f19c142ea2331f4e2c5e922facf3"
+   },
+   "thumb": {
+    "path": "wallpapers/selftest-wp-1796359562/1/thumb.webp",
+    "sha256": "a38f2d7f27c766b29c768a9d7a71b3dcad2acef24ed1a70044e38f18156eebaa"
+   },
+   "preview": {
+    "path": "wallpapers/selftest-wp-1796359562/1/preview.webp",
+    "sha256": "00dba05838df946f2e85f0ac97510f588eb76978c8a8d4b1b402099e5392e83f"
    }
   }
  ]
