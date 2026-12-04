@@ -1,9 +1,9 @@
-WATHEMER-STORE 1 a48cf502 MEUCIAEJiHyTXeJrLPBjR8oCXTPTJnpS9TKIR1zXxwLsOyEwAiEAsj64IkW9/uAy/e1dNUqHJ9KesSDGjvw0/LPejd47Rmc=
+WATHEMER-STORE 1 a48cf502 MEYCIQDEsvzg5p0iYVkc4DlASa4gr1DrhgtozW1wOp0XlG1lCQIhAK1cz4Yj/0siGqAGmkf4H5ggl+iwylYYzqDSqvt7MVsV
 {
  "schema": 1,
  "store": "wathemer/themes-staging",
- "serial": 13,
- "generated": "2026-12-04T04:52:46Z",
+ "serial": 14,
+ "generated": "2026-12-04T04:53:22Z",
  "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
@@ -80,36 +80,6 @@ WATHEMER-STORE 1 a48cf502 MEUCIAEJiHyTXeJrLPBjR8oCXTPTJnpS9TKIR1zXxwLsOyEwAiEAsj
    }
   }
  ],
- "packs": [
-  {
-   "id": "selftest-pk-1796359562",
-   "version": 1,
-   "name": "Fixture pack",
-   "author": "Self-test",
-   "description": "A test pack.",
-   "category": "selftest",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "minApp": 245,
-   "tags": [],
-   "colour": false,
-   "icons": 3,
-   "file": {
-    "url": "https://github.com/wathemer/themes-staging/releases/download/pk-selftest-pk-1796359562-v1/pk-selftest-pk-1796359562-v1.wtpack",
-    "size": 1445,
-    "sha256": "f7aa5d83f9a9f093e41b7830ae3799b4ec6ea8534cba630e42c2f99eed2cfc19"
-   },
-   "thumb": {
-    "path": "packs/selftest-pk-1796359562/1/thumb.webp",
-    "sha256": "3e0e5c73a3bc0255d2da134e1b4d5792e68e7ad402b932ee770f52ee08876689"
-   },
-   "shots": [
-    {
-     "path": "packs/selftest-pk-1796359562/1/shot-1.webp",
-     "sha256": "a944c57c9898bd96e46893a571b01b2ad7af28e9b77a852f1fa119c379ead449"
-    }
-   ]
-  }
- ],
+ "packs": [],
  "wallpapers": []
 }
