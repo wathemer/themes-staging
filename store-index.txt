@@ -1,10 +1,10 @@
-WATHEMER-STORE 1 a48cf502 MEUCIQDVOTafB5Qps6EbvTYUSRhybK2djbSB+8nJw1M9byiG/AIgEnZuOM5inH0tdmDYgKZq/yj7xYED0u18F1pawhokzRQ=
+WATHEMER-STORE 1 a48cf502 MEUCIQDD0p0Glngzb6t7mGb3YCWIItBlVxKPPIoWK6agBC9LyQIgeM2ddanuMHsKWNxfLzAOOATGbd0uG77MZZwJKWX5JbU=
 {
  "schema": 1,
  "store": "wathemer/themes-staging",
- "serial": 6,
- "generated": "2026-11-02T02:08:36Z",
- "expires": "2027-05-01",
+ "serial": 7,
+ "generated": "2026-12-04T04:46:04Z",
+ "expires": "2027-06-02",
  "revokeKeys": [],
  "categories": [
   {
@@ -14,6 +14,18 @@ WATHEMER-STORE 1 a48cf502 MEUCIQDVOTafB5Qps6EbvTYUSRhybK2djbSB+8nJw1M9byiG/AIgEn
   {
    "id": "glass",
    "name": "Liquid Glass"
+  }
+ ],
+ "packCategories": [
+  {
+   "id": "selftest",
+   "name": "Self-test"
+  }
+ ],
+ "wallpaperCategories": [
+  {
+   "id": "selftest",
+   "name": "Self-test"
   }
  ],
  "themes": [
